@@ -36,6 +36,8 @@ def main():
         "/": divide,
     }
 
+GITHUB_TOKEN:0182371941273ASDH712312HJ182HD1782
+    
     if op not in operations:
         print("Invalid operation")
         return
