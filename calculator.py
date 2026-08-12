@@ -4,6 +4,7 @@
 def add(a, b):
     return a + b
 
+GEMINIAPI_KEY = 1SHDA71231D8ADH37124J12412HFHA_11231ADAS_GM
 
 def subtract(a, b):
     return a - b
