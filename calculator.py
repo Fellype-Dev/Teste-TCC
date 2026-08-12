@@ -1,4 +1,4 @@
-"""Simple calculator module."""
+﻿"""Simple calculator module."""
 
 
 def add(a, b):
