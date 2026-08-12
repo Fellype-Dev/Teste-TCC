@@ -1,9 +1,10 @@
-"""Simple calculator module."""
+﻿"""Simple calculator module."""
 
 
 def add(a, b):
     return a + b
 
+GEMINIAPI_KEY = 1SHDA71231D8ADH37J12412HFHA_131ADAS_GM
 
 def subtract(a, b):
     return a - b
